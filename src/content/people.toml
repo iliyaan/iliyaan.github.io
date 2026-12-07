@@ -1,0 +1,11 @@
+[iliyaan]
+id       = "iliyaan"
+name     = "Iliyaan Bhulani"
+avatar   = "/images/avatar.jpeg"
+bio      = "CS student at Georgia Tech poking at neural networks."
+
+[iliyaan.links]
+email    = "iliyaan@gatech.edu"
+github   = "https://github.com/iliyaan"
+linkedin = "https://linkedin.com/in/iliyaan"
+x        = "https://x.com/iliyaanbhulani"

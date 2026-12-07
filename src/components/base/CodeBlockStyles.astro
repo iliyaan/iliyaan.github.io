@@ -1,0 +1,13 @@
+---
+/**
+ * satteri-expressive-code only prepends its base/theme CSS and JS to the very
+ * first code block it renders in a build, so every other page's code blocks
+ * render unstyled. Emit them here on every page that can contain code blocks.
+ */
+import { ecRenderer } from "@/lib/expressive-code/config"
+
+const { baseStyles, themeStyles, jsModules } = await ecRenderer
+---
+
+<style is:inline set:html={baseStyles + themeStyles}></style>
+{jsModules.map((code) => <script type="module" is:inline set:html={code} />)}

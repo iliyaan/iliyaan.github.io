@@ -1,0 +1,16 @@
+
+.astro/
+.claude/worktrees/
+.DS_Store
+.env
+.env.production
+.idea/
+.playwright-cli/
+.wrangler/
+dist/
+node_modules/
+npm-debug.log*
+output/
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
